@@ -14,6 +14,7 @@ Site estático em HTML, CSS e JavaScript, sem dependências de execução ou ser
 - `media/`: recursos locais utilizados pelo site.
 - `privacidade.html`: aviso de navegação e serviços externos.
 - `vercel.json`: cabeçalhos de proteção do navegador.
+- `scripts/check.mjs`: verificação estrutural local, sem dependências. Execute `node scripts/check.mjs`.
 
 ## Manutenção
 

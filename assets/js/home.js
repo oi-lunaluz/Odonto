@@ -171,7 +171,7 @@ function initInstitutionalVideos() {
     state.forEach((_, video) => observer.observe(video));
   } else {
     state.forEach(current => { current.visible = true; });
-    // Older browsers: visitor starts playback manually.
+    // Navegadores antigos: reprodução manual pelo visitante.
   }
   document.addEventListener('visibilitychange', () => {
     state.forEach((current, video) => {
@@ -181,7 +181,7 @@ function initInstitutionalVideos() {
   });
 }
 
-// 05. Fallback for the external professional portrait.
+// 05. Tratamento de falhas na fotografia externa da profissional.
 function initImageFallbacks() {
   document.querySelectorAll('.feature-photo img').forEach(image => {
     function hideFailedImage() { image.hidden = true; }

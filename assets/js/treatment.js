@@ -2,7 +2,7 @@
 'use strict';
 
 (() => {
-  // 01. Resolve the requested treatment; old whitening URLs remain valid.
+  // 01. Identifica a especialidade solicitada e preserva o link antigo de clareamento.
   const requestedId = new URLSearchParams(location.search).get('id');
   const id = requestedId === 'clareamento' ? 'estetica' : requestedId;
   const treatment = (window.OFFICEDENTE_TREATMENTS || []).find(item => item.id === id);
@@ -19,7 +19,7 @@
     return node;
   }
 
-  // 02. Content approved by the clinic; textContent prevents HTML injection.
+  // 02. Conteúdo aprovado pela clínica; textContent impede a interpretação de texto como HTML.
   document.title = treatment.name + ' | Officedente';
   put('name', treatment.name);
   put('summary', treatment.summary);
@@ -30,20 +30,20 @@
     byId('steps').append(item);
   });
 
-  // 03. Optional procedures and treatments.
+  // 03. Procedimentos e tratamentos opcionais.
   if (Array.isArray(treatment.procedures) && treatment.procedures.length) {
     put('procedures-title', treatment.proceduresTitle || 'Procedimentos realizados');
     treatment.procedures.forEach(procedure => byId('procedures-list').append(element('li', procedure)));
     byId('procedures-section').hidden = false;
   }
 
-  // 04. Contact: transfer to WhatsApp only on click, without collecting patient data on this page.
+  // 04. Contato: direciona ao WhatsApp apenas ao clicar, sem coletar dados nesta página.
   const message = 'Olá, gostaria de saber mais sobre ' + treatment.name + ' e agendar uma avaliação.';
   document.querySelectorAll('.booking').forEach(link => {
     link.href = 'https://wa.me/556993282228?text=' + encodeURIComponent(message);
   });
 
-  // 05. Professional names, qualifications, registration and optional institutional link.
+  // 05. Nomes, qualificações, registros e links profissionais.
   const people = byId('treatment-people');
   if (treatment.professionals?.length) {
     treatment.professionals.forEach(([name, area, cro, bio]) => {
@@ -66,8 +66,8 @@
     byId('team-fallback').hidden = false;
   }
 
-  // 06. Optional treatment illustrations: only local media paths, with descriptive alternative text.
-  // Before inserting patient images or clinical material, obtain the clinic's ethics/privacy approval.
+  // 06. Ilustrações opcionais: arquivos locais com texto alternativo descritivo.
+  // Antes de inserir imagens clínicas, obter aprovação ética e de privacidade da clínica.
   const imageGrid = byId('treatment-gallery').querySelector('.treatment-image-grid');
   const images = Array.isArray(treatment.images) ? treatment.images : [];
   images.filter(item => item && typeof item.src === 'string' && /^media\/[a-zA-Z0-9._-]+\.(webp|jpg|jpeg|png|avif)$/i.test(item.src) && typeof item.alt === 'string' && item.alt.trim()).forEach(item => {
@@ -83,7 +83,7 @@
   });
   if (imageGrid.children.length) byId('treatment-gallery').hidden = false;
 
-  // 07. Show age-specific material and reveal the completed page.
+  // 07. Exibe conteúdo infantil quando aplicável e libera a página pronta.
   if (id === 'ortodontia-infantil') byId('child-content').hidden = false;
   byId('detail').hidden = false;
 })();

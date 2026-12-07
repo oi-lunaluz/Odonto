@@ -1,55 +1,124 @@
 <!doctype html>
 <html lang="pt-BR">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#ffffff"><title>Especialidades | Officedente</title>
-<link rel="icon" href="media/favicon.jpg">
-<link rel="stylesheet" href="assets/css/treatment.css">
-</head>
-<body>
-<header><div class="wrap nav"><a href="index.html" class="brand">officedente<small>ODONTOLOGIA</small></a><a class="back" href="index.html#services">← Especialidades</a></div>
-</header>
-<main id="detail" hidden>
-<!-- 01 · Nome, resumo e agendamento -->
-<section class="hero"><div class="wrap hero-grid"><div><div class="eyebrow">Especialidades · Officedente</div><h1 id="name"></h1><p id="summary"></p><a class="btn booking" href="#">Agendar avaliação ↗</a></div></div>
-</section>
-<!-- 02 · Descrição e etapas do tratamento -->
-<section class="section"><div class="wrap split"><div><div class="eyebrow">Sobre o tratamento</div><h2>Entenda como funciona.</h2><p id="description"></p></div><div><div class="eyebrow">Cuidado individualizado</div><ol class="steps" id="steps"></ol></div></div>
-</section>
-<!-- 03 · Lista opcional de procedimentos -->
-<section class="section procedures-section" id="procedures-section" hidden aria-labelledby="procedures-title"><div class="wrap"><div class="procedures-panel"><h2 id="procedures-title">Procedimentos realizados</h2><ul id="procedures-list" class="procedures-list"></ul></div></div>
-</section>
-<!-- 04 · Galeria opcional de imagens autorizadas -->
-<section class="section" id="treatment-gallery" hidden><div class="wrap"><div class="eyebrow">Conheça o tratamento</div><h2>O cuidado em cada detalhe.</h2><div class="treatment-image-grid"></div></div>
-</section>
-<!-- 05 · Conteúdo complementar de ortodontia infantil -->
-<section class="section child-content" id="child-content" hidden><div class="wrap">
-<article class="child-content-card"><div class="child-content-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="29" height="29" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01" stroke-linecap="round" stroke-width="2.5"/></svg></div><div class="child-content-copy"><div class="eyebrow">Conteúdo para as famílias</div><h2>Uma ida ao dentista mais leve para as crianças.</h2><p>Confira também este conteúdo no Instagram da clínica sobre o cuidado com os pequenos.</p><a class="child-content-link" href="https://www.instagram.com/p/DFp5aXhR8zA/" target="_blank" rel="noopener noreferrer">Conhecer mais no Instagram <span aria-hidden="true">↗</span></a></div>
-</article></div>
-</section>
-<!-- 06 · Profissionais vinculados -->
-<section class="section professional-area"><div class="wrap"><div class="eyebrow">Equipe Officedente</div><h2>Quem cuida do seu sorriso.</h2><p class="professional-intro">Conheça os profissionais da área de atuação relacionada a esta especialidade.</p><div class="treatment-people" id="treatment-people"></div><p id="team-fallback" hidden>Entre em contato para confirmar o profissional indicado para a sua avaliação.</p><a class="back" href="index.html#equipe">Conheça a equipe completa ↗</a></div>
-</section>
-<!-- 07 · Estrutura da clínica -->
-<section class="section" id="clinic-gallery"><div class="wrap"><div class="eyebrow">Conheça nosso espaço</div><h2>Um ambiente pensado para acolher.</h2><div class="gallery">
-<figure><img src="media/clinica-consultorio.webp" decoding="async" alt="Consultório odontológico" loading="lazy"><figcaption>Consultório</figcaption>
-</figure>
-<figure><img src="media/clinica-sala.webp" decoding="async" alt="Sala de atendimento" loading="lazy"><figcaption>Sala de atendimento</figcaption>
-</figure></div></div>
-</section>
-<!-- 08 · Agendamento -->
-<section class="cta"><div class="wrap"><h2>Vamos conversar sobre seu sorriso?</h2><p>Agende uma avaliação para conhecer as opções indicadas para você.</p><a class="btn booking" href="#">Agendar pelo WhatsApp ↗</a></div>
-</section>
-</main>
-<main id="missing" class="section" hidden><div class="wrap"><h1>Especialidades Officedente</h1><p>Selecione um tratamento na página principal.</p><a class="back" href="index.html#services">← Voltar para especialidades</a></div>
-</main>
-<footer>Officedente · Porto Velho, RO · Tratamentos sujeitos à avaliação odontológica. <a href="privacidade.html">Aviso de privacidade</a>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
+    <title>Especialidades | Officedente</title>
+    <link rel="icon" href="media/favicon.jpg">
+    <link rel="stylesheet" href="assets/css/treatment.css">
+  </head>
+  <body>
+    <header>
+      <div class="wrap nav"><a href="index.html" class="brand">officedente<small>ODONTOLOGIA</small></a><a class="back" href="index.html#services">← Especialidades</a></div>
+    </header>
+    <main id="detail" hidden>
+      <!-- 01 · Nome, resumo e agendamento -->
+      <section class="hero">
+        <div class="wrap hero-grid">
+          <div>
+            <div class="eyebrow">Especialidades · Officedente</div>
+            <h1 id="name"></h1>
+            <p id="summary"></p>
+            <a class="btn booking" href="#">Agendar avaliação ↗</a>
+          </div>
+        </div>
+      </section>
+      <!-- 02 · Descrição e etapas do tratamento -->
+      <section class="section">
+        <div class="wrap split">
+          <div>
+            <div class="eyebrow">Sobre o tratamento</div>
+            <h2>Entenda como funciona.</h2>
+            <p id="description"></p>
+          </div>
+          <div>
+            <div class="eyebrow">Cuidado individualizado</div>
+            <ol class="steps" id="steps"></ol>
+          </div>
+        </div>
+      </section>
+      <!-- 03 · Lista opcional de procedimentos -->
+      <section class="section procedures-section" id="procedures-section" hidden aria-labelledby="procedures-title">
+        <div class="wrap">
+          <div class="procedures-panel">
+            <h2 id="procedures-title">Procedimentos realizados</h2>
+            <ul id="procedures-list" class="procedures-list"></ul>
+          </div>
+        </div>
+      </section>
+      <!-- 04 · Galeria opcional de imagens autorizadas -->
+      <section class="section" id="treatment-gallery" hidden>
+        <div class="wrap">
+          <div class="eyebrow">Conheça o tratamento</div>
+          <h2>O cuidado em cada detalhe.</h2>
+          <div class="treatment-image-grid"></div>
+        </div>
+      </section>
+      <!-- 05 · Conteúdo complementar de ortodontia infantil -->
+      <section class="section child-content" id="child-content" hidden>
+        <div class="wrap">
+          <article class="child-content-card">
+            <div class="child-content-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="29" height="29" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01" stroke-linecap="round" stroke-width="2.5"/></svg></div>
+            <div class="child-content-copy">
+              <div class="eyebrow">Conteúdo para as famílias</div>
+              <h2>Uma ida ao dentista mais leve para as crianças.</h2>
+              <p>Confira também este conteúdo no Instagram da clínica sobre o cuidado com os pequenos.</p>
+              <a class="child-content-link" href="https://www.instagram.com/p/DFp5aXhR8zA/" target="_blank" rel="noopener noreferrer">Conhecer mais no Instagram <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </section>
+      <!-- 06 · Profissionais vinculados -->
+      <section class="section professional-area">
+        <div class="wrap">
+          <div class="eyebrow">Equipe Officedente</div>
+          <h2>Quem cuida do seu sorriso.</h2>
+          <p class="professional-intro">Conheça os profissionais da área de atuação relacionada a esta especialidade.</p>
+          <div class="treatment-people" id="treatment-people"></div>
+          <p id="team-fallback" hidden>Entre em contato para confirmar o profissional indicado para a sua avaliação.</p>
+          <a class="back" href="index.html#equipe">Conheça a equipe completa ↗</a>
+        </div>
+      </section>
+      <!-- 07 · Estrutura da clínica -->
+      <section class="section" id="clinic-gallery">
+        <div class="wrap">
+          <div class="eyebrow">Conheça nosso espaço</div>
+          <h2>Um ambiente pensado para acolher.</h2>
+          <div class="gallery">
+            <figure>
+              <img src="media/clinica-consultorio.webp" decoding="async" alt="Consultório odontológico" loading="lazy">
+              <figcaption>Consultório</figcaption>
+            </figure>
+            <figure>
+              <img src="media/clinica-sala.webp" decoding="async" alt="Sala de atendimento" loading="lazy">
+              <figcaption>Sala de atendimento</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+      <!-- 08 · Agendamento -->
+      <section class="cta">
+        <div class="wrap">
+          <h2>Vamos conversar sobre seu sorriso?</h2>
+          <p>Agende uma avaliação para conhecer as opções indicadas para você.</p>
+          <a class="btn booking" href="#">Agendar pelo WhatsApp ↗</a>
+        </div>
+      </section>
+    </main>
+    <main id="missing" class="section" hidden>
+      <div class="wrap">
+        <h1>Especialidades Officedente</h1>
+        <p>Selecione um tratamento na página principal.</p>
+        <a class="back" href="index.html#services">← Voltar para especialidades</a>
+      </div>
+    </main>
+    <footer>Officedente · Porto Velho, RO · Tratamentos sujeitos à avaliação odontológica. <a href="privacidade.html">Aviso de privacidade</a>
 <!-- Identificação legal: complementar com dados oficiais da clínica e do responsável técnico. -->
 </footer>
-<script src="treatments.js" defer>
+    <script src="treatments.js" defer>
 </script>
-<script src="assets/js/treatment.js" defer>
+    <script src="assets/js/treatment.js" defer>
 </script>
-</body>
+  </body>
 </html>
