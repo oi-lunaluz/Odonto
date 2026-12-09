@@ -40,7 +40,7 @@
   // 04. Contato: direciona ao WhatsApp apenas ao clicar, sem coletar dados nesta página.
   const message = 'Olá, gostaria de saber mais sobre ' + treatment.name + ' e agendar uma avaliação.';
   document.querySelectorAll('.booking').forEach(link => {
-    link.href = 'https://wa.me/556993282228?text=' + encodeURIComponent(message);
+    link.href = 'https://wa.me/5569993282228?text=' + encodeURIComponent(message);
   });
 
   // 05. Nomes, qualificações, registros e links profissionais.
